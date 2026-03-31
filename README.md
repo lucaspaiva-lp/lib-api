@@ -1,6 +1,7 @@
 # Biblioteca API - Estrutura e Reforço de Conceitos
 
 Esta API foi estruturada utilizando **FastAPI** para gerenciar o fluxo de livros e leitores, focando na organização de código por camadas e automação de ambiente com Docker para utilização em diferentes máquinas.
+> **Observação:** O projeto foi desenvolvido como uma atividade prática de sala de aula, seguindo estritamente as orientações e requisitos propostos pelo professor para a consolidação de conceitos de backend.
 
 ## Execução do Projeto
 
